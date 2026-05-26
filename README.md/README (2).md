@@ -127,7 +127,7 @@ pip install pandas numpy matplotlib seaborn jupyter
 ```bash
 # 1. Clone the repo
 git clone https://github.com/OchePrince/-ecommerce-data-analysis.git
-cd ecommerce-data-analysis
+cd -ecommerce-data-analysis
 
 # 2. Install dependencies
 pip install pandas numpy matplotlib seaborn jupyter
