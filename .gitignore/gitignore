@@ -1,0 +1,30 @@
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.venv
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data — raw file is tracked; large exports can be ignored
+# Uncomment the line below if your CSVs are too large for GitHub (>100MB)
+# data/*.csv
+
+# Outputs (charts, exports) — optional, uncomment to exclude
+# outputs/
